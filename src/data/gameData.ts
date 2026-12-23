@@ -8,13 +8,13 @@ import {
 } from '../types/game';
 
 export const DEFAULT_BACKGROUNDS = {
-  welcome: '/src/assets/images/bg_snowy_village_1798039025984.jpg',
-  stage1: '/src/assets/images/bg_snowy_village_1798039025984.jpg',
-  stage2: '/src/assets/images/bg_candy_workshop_1798039027174.jpg',
-  stage3: '/src/assets/images/bg_candy_workshop_1798039027174.jpg',
-  stage4: '/src/assets/images/bg_reindeer_forest_1798039026415.jpg',
-  stage5: '/src/assets/images/bg_crystal_castle_1798039029377.jpg',
-  stage6: '/src/assets/images/bg_snowy_village_1798039025984.jpg',
+  welcome: '/assets/backgrounds/bg_snowy_village.jpg',
+  stage1: '/assets/backgrounds/bg_snowy_village.jpg',
+  stage2: '/assets/backgrounds/bg_candy_workshop.jpg',
+  stage3: '/assets/backgrounds/bg_candy_workshop.jpg',
+  stage4: '/assets/backgrounds/bg_reindeer_forest.jpg',
+  stage5: '/assets/backgrounds/bg_crystal_castle.jpg',
+  stage6: '/assets/backgrounds/bg_snowy_village.jpg',
 } as const;
 
 export const ORIGINAL_ATTACHMENTS = {

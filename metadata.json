@@ -1,0 +1,6 @@
+{
+  "name": "Merry Match Quest",
+  "description": "มหัศจรรย์ภารกิจจับคู่คริสต์มาส — Interactive 3D clay-art Christmas educational matching game for elementary students to practice memory, English vocabulary, Thai meanings, and pronunciation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

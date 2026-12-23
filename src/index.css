@@ -1,0 +1,342 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --mmq-midnight: #172c52;
+    --mmq-ice: #8dd5f5;
+    --mmq-lavender: #b8a6e8;
+    --mmq-pink: #f4bfd1;
+    --mmq-snow: #f8fbff;
+    --mmq-gold: #efcb80;
+    --mmq-mint: #a5ddd0;
+  }
+
+  html,
+  body {
+    font-family: 'Prompt', 'Fredoka', system-ui, -apple-system, sans-serif;
+    overflow-x: hidden;
+    background-color: #172c52;
+    color: #f8fbff;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  .font-display {
+    font-family: 'Fredoka', 'Prompt', system-ui, sans-serif;
+  }
+
+  button:focus-visible,
+  input:focus-visible,
+  select:focus-visible,
+  [tabindex]:focus-visible {
+    outline: 3px solid #efcb80;
+    outline-offset: 2px;
+  }
+}
+
+/* Safe area support for notched devices */
+.safe-top {
+  padding-top: max(0.75rem, env(safe-area-inset-top));
+}
+.safe-bottom {
+  padding-bottom: max(0.75rem, env(safe-area-inset-bottom));
+}
+.safe-x {
+  padding-left: max(0.75rem, env(safe-area-inset-left));
+  padding-right: max(0.75rem, env(safe-area-inset-right));
+}
+
+/* Premium 3D Clay / Storybook Buttons */
+.btn-3d-blue {
+  background: linear-gradient(180deg, #7cd2fb 0%, #3aa3e8 54%, #257bc4 100%);
+  border: 2.5px solid #efcb80;
+  box-shadow:
+    inset 0 2px 2px rgba(255, 255, 255, 0.72),
+    inset 0 -3px 6px rgba(17, 56, 108, 0.35),
+    0 5px 0 #1c558d,
+    0 10px 22px rgba(9, 20, 44, 0.42);
+  color: #ffffff;
+  text-shadow: 0 2px 4px rgba(13, 41, 82, 0.55);
+  transition: transform 160ms cubic-bezier(0.16, 1, 0.3, 1), filter 160ms ease, box-shadow 160ms ease;
+}
+.btn-3d-blue:hover:not(:disabled) {
+  transform: translateY(-2px);
+  filter: brightness(1.06);
+}
+.btn-3d-blue:active:not(:disabled) {
+  transform: translateY(2px);
+  box-shadow:
+    inset 0 2px 3px rgba(255, 255, 255, 0.5),
+    0 2px 0 #1c558d,
+    0 4px 10px rgba(9, 20, 44, 0.38);
+}
+.btn-3d-blue:disabled {
+  opacity: 0.48;
+  filter: grayscale(0.4);
+  cursor: not-allowed;
+}
+
+.btn-3d-lavender {
+  background: linear-gradient(180deg, #cbbcf8 0%, #987de2 56%, #7558c7 100%);
+  border: 2.5px solid #efcb80;
+  box-shadow:
+    inset 0 2px 2px rgba(255, 255, 255, 0.68),
+    inset 0 -3px 6px rgba(56, 33, 114, 0.35),
+    0 5px 0 #533a99,
+    0 10px 22px rgba(9, 20, 44, 0.4);
+  color: #ffffff;
+  text-shadow: 0 2px 4px rgba(45, 23, 94, 0.55);
+  transition: transform 160ms cubic-bezier(0.16, 1, 0.3, 1), filter 160ms ease, box-shadow 160ms ease;
+}
+.btn-3d-lavender:hover:not(:disabled) {
+  transform: translateY(-2px);
+  filter: brightness(1.06);
+}
+.btn-3d-lavender:active:not(:disabled) {
+  transform: translateY(2px);
+  box-shadow:
+    inset 0 2px 3px rgba(255, 255, 255, 0.5),
+    0 2px 0 #533a99,
+    0 4px 10px rgba(9, 20, 44, 0.35);
+}
+
+.btn-3d-gold {
+  background: linear-gradient(180deg, #fde8aa 0%, #efbf5f 55%, #cf9532 100%);
+  border: 2.5px solid #fff4d2;
+  box-shadow:
+    inset 0 2px 2px rgba(255, 255, 255, 0.8),
+    inset 0 -3px 6px rgba(133, 77, 14, 0.32),
+    0 5px 0 #9d6b18,
+    0 10px 22px rgba(9, 20, 44, 0.4);
+  color: #3a2305;
+  text-shadow: 0 1px 0 rgba(255, 250, 224, 0.65);
+  transition: transform 160ms cubic-bezier(0.16, 1, 0.3, 1), filter 160ms ease, box-shadow 160ms ease;
+}
+.btn-3d-gold:hover:not(:disabled) {
+  transform: translateY(-2px);
+  filter: brightness(1.05);
+}
+.btn-3d-gold:active:not(:disabled) {
+  transform: translateY(2px);
+  box-shadow: 0 2px 0 #9d6b18, 0 4px 10px rgba(9, 20, 44, 0.35);
+}
+
+.btn-3d-mint {
+  background: linear-gradient(180deg, #c7f0e6 0%, #6fc8b5 56%, #429c8a 100%);
+  border: 2.5px solid #efcb80;
+  box-shadow:
+    inset 0 2px 2px rgba(255, 255, 255, 0.72),
+    inset 0 -3px 6px rgba(20, 77, 66, 0.3),
+    0 5px 0 #2e7365,
+    0 10px 20px rgba(9, 20, 44, 0.36);
+  color: #10322c;
+  transition: transform 160ms cubic-bezier(0.16, 1, 0.3, 1), filter 160ms ease;
+}
+.btn-3d-mint:hover:not(:disabled) {
+  transform: translateY(-2px);
+  filter: brightness(1.05);
+}
+.btn-3d-mint:active:not(:disabled) {
+  transform: translateY(2px);
+}
+
+/* Frosted Ice Glass Panel with Champagne Gold Frame */
+.ice-panel {
+  background: linear-gradient(
+    180deg,
+    rgba(235, 244, 255, 0.86) 0%,
+    rgba(222, 228, 252, 0.82) 100%
+  );
+  border: 2.5px solid rgba(239, 203, 128, 0.85);
+  box-shadow:
+    inset 0 2px 4px rgba(255, 255, 255, 0.85),
+    0 16px 40px rgba(10, 22, 50, 0.45);
+  backdrop-filter: blur(12px);
+}
+
+.ice-panel-dark {
+  background: linear-gradient(
+    180deg,
+    rgba(23, 44, 82, 0.88) 0%,
+    rgba(19, 34, 68, 0.92) 100%
+  );
+  border: 2px solid rgba(239, 203, 128, 0.7);
+  box-shadow:
+    inset 0 1px 2px rgba(141, 213, 245, 0.35),
+    0 14px 36px rgba(7, 16, 36, 0.55);
+  backdrop-filter: blur(10px);
+}
+
+/* 3D Card Flip Mechanics */
+.card-scene {
+  perspective: 1100px;
+}
+
+.card-inner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  transform-style: preserve-3d;
+  transition: transform 420ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.card-inner.is-flipped {
+  transform: rotateY(180deg);
+}
+
+.card-face {
+  position: absolute;
+  inset: 0;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+  border-radius: 1.1rem;
+}
+
+.card-face-front {
+  transform: rotateY(180deg);
+}
+
+/* Magical envelope card back */
+.card-back-magic {
+  background:
+    radial-gradient(circle at 30% 20%, rgba(255, 255, 255, 0.38), transparent 55%),
+    linear-gradient(145deg, #8dd5f5 0%, #8ea9eb 48%, #b8a6e8 100%);
+  border: 2.5px solid #efcb80;
+  box-shadow:
+    inset 0 2px 4px rgba(255, 255, 255, 0.7),
+    inset 0 -4px 8px rgba(49, 60, 122, 0.3),
+    0 6px 14px rgba(12, 24, 52, 0.38);
+}
+
+.card-front-snow {
+  background: linear-gradient(180deg, #ffffff 0%, #f5f9ff 100%);
+  border: 2.5px solid #efcb80;
+  box-shadow:
+    inset 0 2px 3px rgba(255, 255, 255, 0.9),
+    0 6px 16px rgba(12, 24, 52, 0.32);
+}
+
+.card-matched-glow {
+  border-color: #f6c95e !important;
+  box-shadow:
+    0 0 0 3px rgba(239, 203, 128, 0.72),
+    0 0 24px rgba(239, 203, 128, 0.75),
+    0 8px 18px rgba(12, 24, 52, 0.32) !important;
+}
+
+/* Gentle Storybook Animations */
+@keyframes floatGentle {
+  0%,
+  100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-7px);
+  }
+}
+
+@keyframes swayMascot {
+  0%,
+  100% {
+    transform: translateY(0px) rotate(-1.5deg);
+  }
+  50% {
+    transform: translateY(-6px) rotate(1.8deg);
+  }
+}
+
+@keyframes popIn {
+  0% {
+    opacity: 0;
+    transform: scale(0.86) translateY(8px);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+@keyframes comboFloat {
+  0% {
+    opacity: 0;
+    transform: translateY(12px) scale(0.8);
+  }
+  20% {
+    opacity: 1;
+    transform: translateY(-4px) scale(1.08);
+  }
+  80% {
+    opacity: 1;
+    transform: translateY(-14px) scale(1);
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(-28px) scale(0.95);
+  }
+}
+
+@keyframes starPop {
+  0% {
+    opacity: 0;
+    transform: scale(0.2) rotate(-25deg);
+  }
+  65% {
+    opacity: 1;
+    transform: scale(1.18) rotate(6deg);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) rotate(0deg);
+  }
+}
+
+.animate-float-gentle {
+  animation: floatGentle 4.2s ease-in-out infinite;
+}
+
+.animate-sway-mascot {
+  animation: swayMascot 3.8s ease-in-out infinite;
+}
+
+.animate-pop-in {
+  animation: popIn 260ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-combo-float {
+  animation: comboFloat 1250ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-star-pop {
+  animation: starPop 480ms cubic-bezier(0.34, 1.56, 0.64, 1) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-float-gentle,
+  .animate-sway-mascot,
+  .animate-pop-in,
+  .animate-combo-float,
+  .animate-star-pop {
+    animation: none !important;
+  }
+  .card-inner {
+    transition: transform 120ms linear !important;
+  }
+}
+
+/* Print styles for Certificate */
+@media print {
+  body * {
+    visibility: hidden;
+  }
+  #printable-certificate,
+  #printable-certificate * {
+    visibility: visible;
+  }
+  #printable-certificate {
+    position: fixed;
+    inset: 0;
+    margin: auto;
+    box-shadow: none !important;
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
+  }
+}
